@@ -3,123 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sushant Sapkota - Portfolio</title>
-    <link rel="stylesheet" href="week1/css/style.css">
+    <title>User Registration</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header id="hero">
-        <video autoplay loop muted id="video-background">
-            <source src="week1/videos/portfolioVideo.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-        </video>
-        <nav class="navbar">
-            <span class="logo">Sushant Sapkota</span>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation" id="menu-button">☰</button>
-        </nav>
-        <div class="hero-content">
-            <h1>Sushant Sapkota</h1>
-            <p>Frontend Developer & UI/UX Enthusiast</p>
-        </div>
-    </header>
 
-   <section id="about" class="about-section">
-        <div class="container">
-            <h2>About Me</h2>
-            <div class="about-content">
-                <div class="profile-image-wrapper">
-                    <img id="profile-pic" src="week1/images/portfolio.jpg" alt="Sushant Sapkota Profile" class="profile-image">
-                </div>
-                <div class="about-text">
-                    <p>Hi! I'm Sushant Sapkota, a frontend developer with a passion for creating user-centric digital experiences. With 5+ years of experience in web development, I specialize in building responsive, accessible, and visually stunning websites.</p>
-                    <p>I love collaborating with teams to bring innovative ideas to life. Whether it's crafting pixel-perfect UIs or optimizing performance, I'm committed to delivering excellence in every project.</p>
-                    <p>When I'm not coding, you'll find me exploring new design trends, contributing to open-source projects, or enjoying outdoor activities.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div class="container">
+        <h2>Register</h2>
+        <form id="regForm" action="registration.php" method="POST">
+            
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
 
-    <section id="skills">
-        <div class="container">
-            <h2>Skills</h2>
-            <div class="skills-flex">
-                <div class="skill-item">HTML5</div>
-                <div class="skill-item">CSS3</div>
-                <div class="skill-item">JavaScript</div>
-                <div class="skill-item">Responsive Design</div>
-                <div class="skill-item">Git</div>
-                <div class="skill-item">Flexbox</div>
-                <div class="skill-item">CSS Grid</div>
-                <div class="skill-item">Bootstrap</div>
-            </div>
-        </div>
-    </section>
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email">
 
-    <section id="projects">
-        <div class="container">
-            <h2>Projects</h2>
-            <div id="projects-grid">
-                <div class="project-card">
-                    <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
-                    <h3>Weather Web App</h3>
-                    <p>A web application that displays real-time weather data using APIs with clean UI and responsive design.</p>
-                </div>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password">
 
-                <div class="project-card">
-                    <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
-                    <h3>Virtual City Game</h3>
-                    <p>An interactive 3D city simulation game built in Unity with exploration and building mechanics.</p>
-                </div>
+            <label for="confirm_password">Confirm Password:</label>
+            <input type="password" id="confirm_password" name="confirm_password">
 
-                <div class="project-card">
-                    <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
-                    <h3>To-Do List App</h3>
-                    <p>A simple task management application with add, delete, and mark complete functionality.</p>
-                </div>
+            <button type="submit">Register</button>
+        </form>
+    </div>
 
-                <div class="project-card">
-                    <div class="project-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);"></div>
-                    <h3>Portfolio Website</h3>
-                    <p>A responsive portfolio website showcasing projects and skills with modern design and smooth navigation.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+    <script src="script.js"></script>
 
-    <section id="contact">
-        <div class="container">
-            <h2>Contact</h2>
-            <form id="contact-form">
-                <div class="form-group">
-                    <label for="name">Name *</label>
-                    <input type="text" id="name" name="name" required>
-                </div>
-
-                <div class="form-group">
-                    <label for="email">Email *</label>
-                    <input type="email" id="email" name="email" required>
-                </div>
-
-                <div class="form-group">
-                    <label for="message">Message *</label>
-                    <textarea id="message" name="message" rows="5" required></textarea>
-                </div>
-
-                <button type="submit">Send Message</button>
-                <div id="form-message"></div>
-            </form>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2025 Sushant Sapkota. All rights reserved.</p>
-    </footer>
-
-    <script src="week1/scripts/script.js"></script>
 </body>
 </html>
